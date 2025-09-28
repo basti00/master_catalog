@@ -1,0 +1,66 @@
+
+MAJOR: 40.0 of 40.0 required ✅
+   Advanced Robotics (3.0 ECTS)
+   Advanced Robotics (2.0 ECTS)
+   Deep Learning (3.0 ECTS)
+   Deep Learning (2.0 ECTS)
+   Grundlagen der Artificial Intelligence und LogikDE (3.0 ECTS)
+   Intelligent Systems (3.0 ECTS)
+   Intelligent Systems (2.0 ECTS)
+   Knowledge Discovery & Data Mining 1 (1.5 ECTS)
+   Mobile Robots (3.0 ECTS)
+   Mobile Robots (2.0 ECTS)
+   Navigation Systems (3.0 ECTS)
+   Optimization and Control, Laboratory (1.5 ECTS)
+   Nonlinear Signal Processing (1.5 ECTS)
+   Robot Vision (3.0 ECTS)
+   Robot Vision (2.0 ECTS)
+   Software Engineering for Autonomous Robots (3.0 ECTS)
+   State Estimation and Filtering (1.5 ECTS)
+
+MINOR: 20.0 of 20.0 required ✅
+   Computer Vision 2DE (2.5 ECTS)
+   Computer-Aided Geometric Design (5.0 ECTS)
+   Computergrafik 2DE (2.5 ECTS)
+   GPU Programming (5.0 ECTS)
+   Real-Time Graphics (3.0 ECTS)
+   Real-Time Graphics (2.0 ECTS)
+
+WAHL_: 15.0 of 14.0 required ✅
+   Context-Aware Computing (3.0 ECTS)
+   Context-Aware Computing (1.5 ECTS)
+   Knowledge Discovery & Data Mining 1 (3.0 ECTS)
+   Fundamentals of geometry processing (4.5 ECTS)
+   Kernenergie und Umwelt DE (3.0 ECTS)
+
+FREI_: 6.0 of 6.0 required ✅
+   Automotive Sensors and Actuators (3.0 ECTS)
+   Erneuerbare Energien (3.0 ECTS)
+
+Institute 4xx ECTS: 18.0 of 18.0 required ✅
+  Institute: 448, Context-Aware Computing (3.0 ECTS)
+  Institute: 448, Context-Aware Computing (1.5 ECTS)
+  Institute: 443, Optimization and Control, Laboratory (1.5 ECTS)
+  Institute: 442, Nonlinear Signal Processing (1.5 ECTS)
+  Institute: 443, State Estimation and Filtering (1.5 ECTS)
+  Institute: 438, Automotive Sensors and Actuators (3.0 ECTS)
+  Institute: 432, Kernenergie und Umwelt DE (3.0 ECTS)
+  Institute: 434, Erneuerbare Energien (3.0 ECTS)
+
+--- Pflich- & Wahlfach ---
+
+MAJOR
+  PF: ['Advanced Robotics', 'Advanced Robotics', 'Robot Vision', 'Robot Vision']
+  WF: ['Intelligent Systems', 'Intelligent Systems', 'Mobile Robots', 'Mobile Robots']
+
+MINOR
+  PF: ['Computer Vision 2DE', 'Computergrafik 2DE']
+  WF: ['Real-Time Graphics', 'Real-Time Graphics']
+
+--- OVERVIEW ---
+MAJOR: 40.0 of 40.0 required ✅
+MINOR: 20.0 of 20.0 required ✅
+WAHL_: 15.0 of 14.0 required ✅
+FREI_: 6.0 of 6.0 required ✅
+MAJOR + MINOR + WAHL: 75.0 of 74.0 required ✅
+Institut 4xx: 18.0 of 18.0 required ✅
